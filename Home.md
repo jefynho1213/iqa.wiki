@@ -1,6 +1,6 @@
 # Welcome to the iqa wiki!
 
-### **Erros : **
+### *Erros : *
 
 `"Ocorreu o erro 0<00M" `- _Significa que a média está abaixo de 0._
 
